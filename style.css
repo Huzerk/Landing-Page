@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --dark-background-color: #1F2937;
+    --main-text: #F9FAF8;
+    --secondary-color-text: #E5E7EB;
+    --action-color: #3882F6;
+
+}
+body{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: "Roboto", sans-serif; 
+}
+
+.container{
+    flex: 1;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+
+}
+
+a{
+    text-decoration: none;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--dark-background-color); 
+    align-items: center;
+    padding: 20px;
+}
+
+.logo{
+    font-size: 24px;
+    color: var(--main-text);
+    font-weight: 600;
+}
+
+.links{
+    display: flex;
+    gap: 10px;
+}
+
+a{
+    color: var(--secondary-color-text);
+}
+
+.section-1{
+    background-color: var(--dark-background-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+}
+
+h1{
+    font-size: 48px;
+    color: var(--main-text);
+}
+
+.secondary-text{
+    font-size: 18px;
+    color: var(--secondary-color-text);
+}
+
+.image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex: 1;
+    width: 500px;
+    height: 250px;
+    background-color: var(--secondary-color-text);
+}
+
+.left{
+    display: flex;
+    gap: 10px;
+    flex-direction: column; 
+    align-items: start;
+    width: 500px;
+    height: 250px;
+    padding: 0px 5px;
+}
+
+.right{
+    width: 500px;
+    display: flex;
+}
